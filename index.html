@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="hi" data-color-scheme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Paradise Bakes & Cafe - रसोई मैनुअल Pro v4.1</title>
+
+    <!-- SEO Optimization -->
+    <meta name="description" content="Complete digital kitchen operations manual for Paradise Bakes & Cafe with 36+ recipes, 12+ equipment guides, FSSAI compliance, and advanced kitchen management tools">
+    <meta name="keywords" content="kitchen manual, restaurant operations, Hindi recipes, FSSAI compliance, Paradise Bakes Cafe, kitchen equipment, food safety">
+    <meta name="author" content="Paradise Bakes & Cafe">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Paradise Bakes & Cafe - Kitchen Manual Pro v4.1">
+    <meta property="og:description" content="Complete digital kitchen operations manual with 36+ recipes, 12+ equipment guides - All Issues Fixed">
+    <meta property="og:type" content="website">
+
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#21808d">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Paradise Kitchen Pro">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Icons -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%2321808d'/><text x='50' y='65' font-family='Arial' font-size='40' text-anchor='middle' fill='white'>🍕</text></svg>">
+</head>
+<body>
+    <!-- Emergency Banner (Auto-hide after 10s) -->
+    <div class="emergency-banner" id="emergencyBanner">
+        <span>🚨 आपातकाल: Medical - 108 | Fire - 101 | Paradise Helpline - +91-9876543210</span>
+        <button class="emergency-close" id="emergencyClose">×</button>
+    </div>
+
+    <!-- Fixed Side Utility Buttons -->
+    <div class="side-buttons" id="sideButtons">
+        <button class="side-btn" id="timerBtn" title="Multi-Timer System" data-action="timer">⏰</button>
+        <button class="side-btn" id="searchBtn" title="Global Search" data-action="search">🔍</button>
+        <button class="side-btn" id="emergencyBtn" title="Emergency Info" data-action="emergency">🚨</button>
+        <button class="side-btn" id="metricsBtn" title="Business Analytics" data-action="metrics">📈</button>
+        <button class="side-btn" id="voiceBtn" title="Voice Search" data-action="voice">🎤</button>
+    </div>
+
+    <!-- App Container -->
+    <div class="app-container" id="appContainer">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="header-content">
+                <div class="logo-section">
+                    <h1>🍕 Paradise Bakes & Cafe</h1>
+                    <p>रसोई मैनुअल - Complete Kitchen Operations Manual v4.1</p>
+                </div>
+                <div class="header-actions">
+                    <button class="icon-btn" id="installBtn" title="Install App">📱</button>
+                    <button class="icon-btn" id="themeToggle" title="Dark Mode">🌙</button>
+                    <button class="icon-btn" id="languageToggle" title="Language">🌐</button>
+                    <button class="icon-btn" id="settingsBtn" title="Settings">⚙️</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Navigation Breadcrumb -->
+        <nav class="nav-breadcrumb" id="navBreadcrumb">
+            <button class="nav-item active" data-view="dashboard">
+                <span class="nav-icon">🏠</span>
+                <span class="nav-text">Dashboard</span>
+            </button>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="main-content" id="mainContent">
+            <!-- Dashboard View -->
+            <div class="view active" id="dashboardView">
+                <!-- Welcome Section -->
+                <section class="welcome-section">
+                    <div class="welcome-card">
+                        <h2>स्वागत है! Welcome to Paradise Kitchen Pro v4.1</h2>
+                        <p>आपका संपूर्ण डिजिटल रसोई सहायक - Complete Digital Kitchen Operations Manual - All Fixed!</p>
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <span class="stat-number">36+</span>
+                                <span class="stat-label">Recipes</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">12+</span>
+                                <span class="stat-label">Equipment</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">100%</span>
+                                <span class="stat-label">FSSAI</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">Fixed</span>
+                                <span class="stat-label">All Issues</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Main Navigation Cards -->
+                <section class="main-navigation">
+                    <div class="nav-grid">
+                        <div class="nav-card clickable" data-module="recipes">
+                            <div class="nav-card-icon">📖</div>
+                            <div class="nav-card-content">
+                                <h3>Recipe Manager</h3>
+                                <p>रेसिपी मैनेजर - Complete recipe database</p>
+                                <span class="nav-card-meta">12 Pizza • 12 Burger • 12 Sandwich</span>
+                            </div>
+                            <button class="card-action" data-action="view-recipes">View All →</button>
+                        </div>
+
+                        <div class="nav-card clickable" data-module="equipment">
+                            <div class="nav-card-icon">🔧</div>
+                            <div class="nav-card-content">
+                                <h3>Equipment Center</h3>
+                                <p>उपकरण केंद्र - All equipment guides</p>
+                                <span class="nav-card-meta">Oven • Fryer • Mixer • More</span>
+                            </div>
+                            <button class="card-action" data-action="view-equipment">View All →</button>
+                        </div>
+
+                        <div class="nav-card clickable" data-module="safety">
+                            <div class="nav-card-icon">🛡️</div>
+                            <div class="nav-card-content">
+                                <h3>Food Safety & Hygiene</h3>
+                                <p>खाद्य सुरक्षा - Complete compliance guide</p>
+                                <span class="nav-card-meta">Temperature • Hygiene • SOPs</span>
+                            </div>
+                            <button class="card-action" data-action="view-safety">View Guide →</button>
+                        </div>
+
+                        <div class="nav-card clickable" data-module="bulk">
+                            <div class="nav-card-icon">📊</div>
+                            <div class="nav-card-content">
+                                <h3>Bulk Preparation</h3>
+                                <p>बल्क तैयारी - Scaling & costing tools</p>
+                                <span class="nav-card-meta">Calculator • Planner • Analytics</span>
+                            </div>
+                            <button class="card-action" data-action="open-bulk">Open Calculator →</button>
+                        </div>
+
+                        <div class="nav-card clickable" data-module="maintenance">
+                            <div class="nav-card-icon">🔧</div>
+                            <div class="nav-card-content">
+                                <h3>Maintenance Hub</h3>
+                                <p>रखरखाव केंद्र - Complete maintenance guide</p>
+                                <span class="nav-card-meta">Checklists • Schedules • SOPs</span>
+                            </div>
+                            <button class="card-action" data-action="view-maintenance">View Hub →</button>
+                        </div>
+
+                        <div class="nav-card clickable" data-module="analytics">
+                            <div class="nav-card-icon">📈</div>
+                            <div class="nav-card-content">
+                                <h3>Business Analytics</h3>
+                                <p>व्यापार विश्लेषण - Performance insights</p>
+                                <span class="nav-card-meta">Sales • Costs • Trends</span>
+                            </div>
+                            <button class="card-action" data-action="view-analytics">View Reports →</button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Quick Access Section -->
+                <section class="quick-access">
+                    <h2>🚀 Quick Access - तुरंत पहुंच</h2>
+                    <div class="quick-links">
+                        <button class="quick-link" data-action="popular-recipes">Popular Recipes</button>
+                        <button class="quick-link" data-action="maintenance-due">Maintenance Due</button>
+                        <button class="quick-link" data-action="safety-checklist">Safety Checklist</button>
+                        <button class="quick-link" data-action="cost-calculator">Cost Calculator</button>
+                        <button class="quick-link" data-action="print-all">Print Manual</button>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Other Views (populated by JavaScript) -->
+            <div class="view" id="recipesView"></div>
+            <div class="view" id="equipmentView"></div>
+            <div class="view" id="safetyView"></div>
+            <div class="view" id="bulkView"></div>
+            <div class="view" id="maintenanceView"></div>
+            <div class="view" id="analyticsView"></div>
+        </main>
+
+        <!-- Multi-Timer Panel -->
+        <div class="timer-panel" id="timerPanel">
+            <div class="timer-header">
+                <h3>⏰ Multi-Timer System</h3>
+                <button class="timer-close" id="timerClose">×</button>
+            </div>
+            <div class="timer-content">
+                <div class="timer-controls">
+                    <button class="btn btn--primary" id="addTimer">+ Add Timer</button>
+                </div>
+                <div class="timer-list" id="timerList">
+                    <div class="timer-placeholder">
+                        <p>No active timers. Click "Add Timer" to start.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Global Search Panel -->
+        <div class="search-panel" id="searchPanel">
+            <div class="search-header">
+                <h3>🔍 Global Search</h3>
+                <button class="search-close" id="searchClose">×</button>
+            </div>
+            <div class="search-content">
+                <input type="text" id="globalSearchInput" placeholder="Search recipes, equipment, procedures..." autocomplete="off">
+                <div class="search-results" id="searchResults">
+                    <div class="search-placeholder">
+                        <p>Type to search across all content...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modals -->
+        <div class="modal-overlay" id="modalOverlay">
+            <div class="modal" id="modal">
+                <div class="modal-header">
+                    <h2 id="modalTitle"></h2>
+                    <button class="modal-close" id="modalClose">×</button>
+                </div>
+                <div class="modal-content" id="modalContent"></div>
+                <div class="modal-actions" id="modalActions"></div>
+            </div>
+        </div>
+
+        <!-- Floating Action Button -->
+        <button class="fab" id="fab" title="Back to Top">
+            <span>↑</span>
+        </button>
+
+        <!-- Toast Container -->
+        <div class="toast-container" id="toastContainer"></div>
+
+        <!-- Offline Indicator -->
+        <div class="offline-indicator" id="offlineIndicator">
+            <span>📶 Offline Mode</span>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="app.js"></script>
+    <script>
+        // Register Service Worker
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('./service-worker.js')
+                    .then(registration => {
+                        console.log('SW registered: ', registration);
+                    })
+                    .catch(registrationError => {
+                        console.log('SW registration failed: ', registrationError);
+                    });
+            });
+        }
+    </script>
+</body>
+</html>

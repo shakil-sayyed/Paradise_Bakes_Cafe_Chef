@@ -1,0 +1,30 @@
+{
+  "name": "Paradise Bakes & Cafe - Kitchen Manual Pro",
+  "short_name": "Paradise Kitchen",
+  "description": "Complete digital kitchen operations manual with 36+ recipes and equipment guides - All Issues Fixed",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fcfcf9",
+  "theme_color": "#21808d",
+  "orientation": "portrait-primary",
+  "categories": [
+    "food",
+    "restaurant",
+    "business",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><circle cx='96' cy='96' r='96' fill='%2321808d'/><text x='96' y='120' font-family='Arial' font-size='60' text-anchor='middle' fill='white'>🍕</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><circle cx='256' cy='256' r='256' fill='%2321808d'/><text x='256' y='320' font-family='Arial' font-size='180' text-anchor='middle' fill='white'>🍕</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
